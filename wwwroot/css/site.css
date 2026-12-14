@@ -60,8 +60,47 @@ body {
   background-color: #0a437c !important;
 }
 
+.navbar-brand{
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
 .navbar a{
   color:white !important;
+}
+
+.dropdown{
+  position: relative;
+  list-style: none;
+}
+
+.dropdown-content{
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #0A437C;
+  min-width: 220px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+.dropdown-content a{
+  display: block;
+  padding: 12px 15px;
+  color: #333;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover{
+  background-color: #111656;
+  color: #0A437C;
+}
+
+.dropdown:hover .dropdown-content{
+  display: block;
 }
 
 .tagline{
@@ -204,3 +243,79 @@ body {
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
+
+.facility{
+  background-color: white;
+  border-left: 6px solid #0A437C;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.facility h3{
+  color: #0A437C;
+  margin-top: 0;
+}
+
+.facility-row{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin: 40p 0;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.facility-image{
+  width: 40%;
+  border-radius: 10px;
+}
+
+.facility-content{
+  flex: 1;
+}
+
+.facility-content h3{
+  color: #0A437C;
+  margin-top: 0;
+}
+
+@media (max-width: 768px){
+  .facility-row,
+  .facility-row.reverse{
+  flex-direction: column;
+}
+
+.facility-image{
+  width: 100%;
+}}
+
+.facility-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.facility-card{
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.facility-card h3{
+  color: #0A437C;
+  margin-top: 0;
+}
+
+.student-feature{
+  border-left: 4px solid #0A437C;
+  padding-left: 20px;
+  margin: 25px 0;
+}
+
+
+

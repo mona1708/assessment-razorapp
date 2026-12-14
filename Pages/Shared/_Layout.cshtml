@@ -21,35 +21,34 @@
                 <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
                     <ul class="navbar-nav flex-grow-1">
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Index">Home</a>
+                            <a class="nav-link text-dark" asp-page="/Index">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Courses">Courses</a>
+                            <a class="nav-link text-dark" asp-page="/Courses">Courses</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/AboutUs">About Us</a>
+                            <a class="nav-link text-dark" asp-page="/AboutUs">About Us</a>
+                        </li>
+                        <li class="dropdown">
+                            <a class="nav-link text-dark" href="#"> 
+                                College
+                            </a>
+                                
+                        <div class="dropdown-content">
+                        <a asp-page="/Staff">Staff</a>
+                        <a asp-page="/Resources">Resources</a>
+                        <a asp-page="/StudentExperience">Student Experience</a>
+                        <a asp-page="/StaffInformation">Staff Information</a>
+                </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-page="/Business">Business</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Staff">Staff</a>
-                        </li>
-                         <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Resources">Resources</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Business">Business</a>
-                        </li> 
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/StaffInformation">Staff Information</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/ContactUs">Contact Us</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/StudentExperience">Student Experience</a>
+                            <a class="nav-link text-dark" asp-page="/ContactUs">Contact Us</a>
                         </li>
                     </ul>
-                </div>
-            </div>
         </nav>
     </header>
     <div class="container">
