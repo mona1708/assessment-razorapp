@@ -1,7 +1,13 @@
+using Microsoft.EntityFrameworkCore;
+using MyRazorApp.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddRazorPages();
+
+builder.Services.AddDbContext<CollegeContext>(options => options.UseSqlite(
+builder.Configuration.GetConnectionString("CollegeConnection")));
 
 var app = builder.Build();
 

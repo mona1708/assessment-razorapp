@@ -317,5 +317,66 @@ body {
   margin: 25px 0;
 }
 
+.course-badge{
+  background-color: #f1a93b;
+  color: 1e293b;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
 
+#contactForm{
+  max-width: 700px;
+}
+
+#contactForm input,
+#contactForm textarea{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+#contactForm button{
+  background-color: #0A437C;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#contactForm button:hover{
+  background-color: #073360;
+}
+
+#formMessage{
+  color: red;
+  font-weight: bold;
+}
+
+@media(max-width: 768px){
+  .course-grid,
+  .facility-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .facility-row{
+    flex-direction: column;
+  }
+
+  .facility-image{
+    width: 100%;
+    height: auto;
+  }
+
+  .navbar-nav{
+    text-align: center;
+  }
+
+  .content-section{
+    padding: 15px;
+  }
+}
 

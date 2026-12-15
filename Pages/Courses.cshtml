@@ -1,4 +1,5 @@
 @page
+@using MyRazorApp.Models
 @model CoursesModel
 @{
     ViewData["Title"] = "Courses";
@@ -25,30 +26,33 @@
     </ul>
 </section>
 
-<h2>Computing Courses</h2>
-
 <div class="course-grid">
+@foreach (var course in Model.Courses.Where(c => c.CourseSubject == "Computing"))
 
+{
 <div class="course-card">
-    <h3>Software Engineering</h3>
-    <p>Gain experience in the whole software development process and prepare for a career in software engineering.
-</p>
+    <h3>@course.CourseTitle</h3>
+    <p>@course.CourseSummary</p>
 
-<p>Award: BEng (Honours)</p>
+    <p><strong>Award:</strong>@course.CourseAwardName</p>
 
-<p>Study Length: 3 / 4 Years
-</p> 
+    <p><strong>Study Length:</strong>@course.StudyLength</p> 
+
+    <p><strong>UCAS Code:</strong>@course.UcasCode</p>
+
+    <p><strong>Mode:</strong>@course.ModeOfAttendance</p>
+
+    <p><strong>Entry:</strong>@course.YearOfEntry</p>
+
+    @if (course.HasFoundationYear == "true")
+            {
+                <span class="course-badge">
+                Foundation Year Available
+                </span>
+            }
+        </div>
+}
 </div>
-
-<div class="course-card">
-    <h3>Cyber Security with Forensics</h3>
-    <p>Prepare for a career in cyber security by designing security systems, identifying evidence of cybercrimes and acting as detectives in a digital world.
-</p>
-<p><strong>Award:</strong> BSc (Honours)</p>
-<p><strong>Study Length:</strong> 3 / 4 Years</p>
-</div></div>
-
-</section>
 
 <section class="content-section">
     <h2>Department of Art, Design & Media</h2>
@@ -65,23 +69,31 @@
         </li>
     </ul>
 </section>
-    <h2>Art and Design</h2>
 
     <div class="course-grid">
-
+        @foreach (var course in Model.Courses.Where(c => c.CourseSubject == "Art and design"))
+{
         <div class="course-card">
-            <h3>Graphic Design</h3>
-            <p>Develop your own creative and innovative approach to graphic design by challenging and exploring contemporary practices through a series of exciting and diverse projects.
-</p>
-            <p><strong>Award:</strong> BA (Honours)</p>
-            <p><strong>Study Length:</strong> 3 / 4 Years</p>
+    <h3>@course.CourseTitle</h3>
+    <p>@course.CourseSummary</p>
+    <p><strong>Award:</strong>@course.CourseAwardName</p>
+
+    <p><strong>Study Length:</strong>@course.StudyLength</p> 
+
+    <p><strong>UCAS Code:</strong>@course.UcasCode</p>
+
+    <p><strong>Mode:</strong>@course.ModeOfAttendance</p>
+
+    <p><strong>Entry:</strong>@course.YearOfEntry</p>
+
+@if (course.HasFoundationYear == "true")
+            {
+                <span class="course-badge">
+                Foundation Year Available
+                </span>
+            }
+
+        </div>
+        }
         </div>
 
-        <div class="course-card">
-            <h3>Game Design and Development</h3>
-            <p>Study a course with a distinctive, practice-based approach to games design – gaining a diverse skill set and useful experience within the field.
-</p>
-            <p><strong>Award:</strong> BA (Honours)</p>
-            <p><strong>Study Length:</strong> 3 / 4 Years</p>
-        </div></div>
-</section>

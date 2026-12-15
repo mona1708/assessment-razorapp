@@ -1,0 +1,87 @@
+@page
+@model CoursesModel
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<h1>Courses</h1>
+<p> Explore our latest courses and advance your skills at Kasper College.</p>
+
+<section class="content-section">
+    <h2>Department of Computing & Digital Technologies</h2>
+    <p>The Department of Computing offers a comprehensive spectrum of undergraduate, postgraduate, and foundation programmes designed to suit applicants with diverse educational backgrounds.</p>
+    <p>Whether you aim to build scalable distributed architectures, secure critical infrastructure against cyber threats, or engineer engaging game engines, our courses combine deep theoretical rigor with industry-standard tooling.</p>
+
+    <ul>
+        <li>
+            <strong>Core Computing Disciplines:</strong> Computer Science, Software Engineering, Cyber Security with Forensics, Computer Networks, and Computer Science for Games.
+        </li>
+        <li>
+            <strong>Postgraduate Programmes:</strong> MSc Computing (conversion pathway for non-computing graduates), MSc Cyber Security, and MPhil Computing and Informatics.
+        </li>
+        <li>
+            <strong>Foundation Years:</strong> Dedicated 4-year programmes providing foundational maths, programming, and web technology principles for students looking to build their entry qualifications.
+        </li>
+    </ul>
+</section>
+
+<h2>Computing Courses</h2>
+
+<div class="course-grid">
+
+<div class="course-card">
+    <h3>Software Engineering</h3>
+    <p>Gain experience in the whole software development process and prepare for a career in software engineering.
+</p>
+
+<p>Award: BEng (Honours)</p>
+
+<p>Study Length: 3 / 4 Years
+</p> 
+</div>
+
+<div class="course-card">
+    <h3>Cyber Security with Forensics</h3>
+    <p>Prepare for a career in cyber security by designing security systems, identifying evidence of cybercrimes and acting as detectives in a digital world.
+</p>
+<p><strong>Award:</strong> BSc (Honours)</p>
+<p><strong>Study Length:</strong> 3 / 4 Years</p>
+</div></div>
+
+</section>
+
+<section class="content-section">
+    <h2>Department of Art, Design & Media</h2>
+    <p>The Department of Art, Design & Media forms an internationally connected creative community housed under one roof.</p>
+    <p>We encourage interdisciplinary exploration, speculative design, and innovative craftsmanship.</p>
+    <p>Our art and design courses don't just train you in software; they foster alternative ways of thinking, making, communicating, and challenging contemporary culture.</p>
+
+    <ul>
+        <li>
+            <strong>Core Design Disciplines:</strong> Graphic Design, Interior Architecture and Design, Game Design and Development, Digital Media Production, Product Design (BA & BSc routes), and Jewellery, Materials & Design.
+        </li>
+        <li>
+            <strong>Studio Culture:</strong> Students enjoy personal studio spaces, collaborative critique areas, and daily access to specialized digital fabrication and traditional making workshops.
+        </li>
+    </ul>
+</section>
+    <h2>Art and Design</h2>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <h3>Graphic Design</h3>
+            <p>Develop your own creative and innovative approach to graphic design by challenging and exploring contemporary practices through a series of exciting and diverse projects.
+</p>
+            <p><strong>Award:</strong> BA (Honours)</p>
+            <p><strong>Study Length:</strong> 3 / 4 Years</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Game Design and Development</h3>
+            <p>Study a course with a distinctive, practice-based approach to games design – gaining a diverse skill set and useful experience within the field.
+</p>
+            <p><strong>Award:</strong> BA (Honours)</p>
+            <p><strong>Study Length:</strong> 3 / 4 Years</p>
+        </div></div>
+</section>
